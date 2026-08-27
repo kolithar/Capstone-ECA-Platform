@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | Student Name | Kolitha Rathnayake |
-| Student Number | UPDATE_ME |
+| Student Number | 241711101 |
 | GCP Project ID | `project-b85be4b9-9bcf-4cbe-85b` |
 
 ## Submodules
